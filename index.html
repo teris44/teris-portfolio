@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio | Full Stack Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Port<span>folio.</span></h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="menu-btn" id="menuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+
+        <div class="home-content">
+
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hello, I'm <span>Teris Rai</span></h1>
+
+            <h2>I'm a <span id="typing"></span></h2>
+
+            <p>
+                I'm a Computer Science student passionate about
+                web development, technology and creating
+                meaningful digital experiences.
+            </p>
+
+            <div class="buttons">
+                <a href="#projects" class="btn">View My Work</a>
+                <a href="#contact" class="btn secondary">Contact Me</a>
+            </div>
+
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+
+        </div>
+
+        <div class="profile-image">
+            <div class="image-circle">
+               <img src="profile.jpg" alt="Profile Picture">
+            </div>
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <h2 class="heading">About <span>Me</span></h2>
+
+        <div class="about-content">
+
+            <h3>Computer Science Student & Developer</h3>
+
+            <p>
+                Hello! I'm a passionate Computer Science student
+                interested in programming and web development.
+
+                Currently, I'm learning Full Stack Development
+                and improving my skills in HTML, CSS, JavaScript
+                and modern web technologies.
+
+                My goal is to become a skilled software developer
+                and build useful applications that solve
+                real-world problems.
+            </p>
+
+            <a href="#contact" class="btn">Let's Talk</a>
+
+        </div>
+
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+
+            <div class="skill-box">
+                <i class="fab fa-html5"></i>
+                <h3>HTML</h3>
+                <p>Web Structure</p>
+            </div>
+
+            <div class="skill-box">
+                <i class="fab fa-css3-alt"></i>
+                <h3>CSS</h3>
+                <p>Web Styling</p>
+            </div>
+
+            <div class="skill-box">
+                <i class="fab fa-js"></i>
+                <h3>JavaScript</h3>
+                <p>Web Interactivity</p>
+            </div>
+
+            <div class="skill-box">
+                <i class="fab fa-react"></i>
+                <h3>React</h3>
+                <p>Frontend Development</p>
+            </div>
+
+            <div class="skill-box">
+                <i class="fab fa-git-alt"></i>
+                <h3>Git & GitHub</h3>
+                <p>Version Control</p>
+            </div>
+
+            <div class="skill-box">
+                <i class="fas fa-code"></i>
+                <h3>Programming</h3>
+                <p>Problem Solving</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+
+        <h2 class="heading">My <span>Projects</span></h2>
+
+        <div class="projects-container">
+
+            <div class="project-box">
+                <i class="fas fa-globe"></i>
+                <h3>Personal Portfolio</h3>
+                <p>A responsive personal portfolio website.</p>
+                <a href="#" class="project-link">View Project</a>
+            </div>
+
+            <div class="project-box">
+                <i class="fas fa-calculator"></i>
+                <h3>Calculator</h3>
+                <p>A simple calculator built using JavaScript.</p>
+                <a href="#" class="project-link">View Project</a>
+            </div>
+
+            <div class="project-box">
+                <i class="fas fa-cloud"></i>
+                <h3>Weather App</h3>
+                <p>A weather application using a weather API.</p>
+                <a href="#" class="project-link">View Project</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+        <h2 class="heading">Contact <span>Me</span></h2>
+
+        <form id="contactForm">
+
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <textarea placeholder="Your Message" rows="6" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Copyright © 2026 Your Name | All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
