@@ -10,7 +10,7 @@
 }
 
 body {
-    background: #1e0202;
+    background: #000000;
     color: #ffffff;
 }
 
@@ -21,7 +21,7 @@ header {
     width: 100%;
     top: 0;
     left: 0;
-    background: #0b1120;
+    background: #0a0f1d;
     padding: 20px 8%;
     z-index: 100;
 }
